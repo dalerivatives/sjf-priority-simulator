@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SJF-Priority Scheduling Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Non-preemptive SJF-Priority Scheduling Algorithm simulator</h1>
+
+        <div class="add-process">
+            <div class="form-group">
+                <label for="process-id">Process ID:</label>
+                <input type="text" id="process-id" placeholder="P1, P2, etc.">
+            </div>
+            <div class="form-group">
+                <label for="burst-time">Burst Time:</label>
+                <input type="number" id="burst-time" placeholder="Enter burst time">
+            </div>
+            <div class="form-group">
+                <label for="arrival-time">Arrival Time:</label>
+                <input type="number" id="arrival-time" placeholder="Enter arrival time">
+            </div>
+            <div class="form-group">
+                <label for="priority">Priority:</label>
+                <input type="number" id="priority" placeholder="Enter priority">
+            </div>
+            <div class="button-group">
+                <button onclick="addProcess()">Add Process</button>
+                <button onclick="executeScheduling()">Execute</button>
+                <button onclick="resetSimulation()" class="reset-button">Reset</button>
+            </div>
+        </div>
+
+        <h2>Process Table</h2>
+        <div class="table-wrapper">
+            <table id="process-table">
+                <thead>
+                    <tr>
+                        <th>Process ID</th>
+                        <th>Arrival Time</th>
+                        <th>Burst Time</th>
+                        <th>Priority</th>
+                        <th>Completion Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Dynamic process rows -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="averages">
+            <p><strong>Average Turnaround Time:</strong> <span id="avg-turnaround-time">0</span></p>
+            <p><strong>Average Waiting Time:</strong> <span id="avg-waiting-time">0</span></p>
+        </div>
+
+        <h2>Gantt Chart</h2>
+        <div id="gantt-chart" class="gantt-chart">
+            <!-- Dynamic Gantt chart -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

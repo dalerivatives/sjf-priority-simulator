@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #544e4e;
+    color: #d4caca;
+    line-height: 1.6;
+    padding: 10px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(44, 42, 42);
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.add-process {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1 1 240px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.add-process input {
+    padding: 10px;
+    margin-top: 5px;
+    width: 100%;
+    border: 1px solid #a59e9e;
+    border-radius: 4px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    background-color: #d1d129;
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    align-self: center;
+}
+
+button:hover {
+    background-color: #d4ddd6;
+}
+
+.reset-button {
+    background-color: #c4d1e1;
+}
+
+.reset-button:hover {
+    background-color: #e4dadb;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ffffff;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+thead {
+    background-color: #354e4e;
+    color: rgb(227, 216, 216);
+}
+
+.averages {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#gantt-chart {
+    display: flex;
+    flex-wrap: nowrap;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.gantt-row {
+    display: flex;
+    flex-wrap: nowrap;
+    margin-bottom: 10px;
+}
+
+.gantt-bar {
+    height: 40px;
+    margin: 2px;
+    background-color: #129d2e;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    line-height: 40px;
+    border-radius: 2px;
+    flex: none;
+}
+
+@media (max-width: 768px) {
+    .add-process {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+
+    button {
+        padding: 10px;
+    }
+
+    .gantt-bar {
+        height: 30px;
+        line-height: 30px;
+    }
+}
